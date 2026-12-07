@@ -10,18 +10,6 @@
 - [07-运行与运维手册](07-运行与运维手册)
 - [08-验收与排障FAQ](08-验收与排障FAQ)
 
-## 组件
-
-- [组件目录](components)
-- [dolphinscheduler](components-dolphinscheduler)
-- [doris](components-doris)
-- [flink](components-flink)
-- [kafka](components-kafka)
-- [minio](components-minio)
-- [rustfs](components-rustfs)
-- [starrocks](components-starrocks)
-- [superset](components-superset)
-
 ## 附录
 
 - [附录说明](appendix)

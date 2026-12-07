@@ -162,16 +162,16 @@ psql -h 127.0.0.1 -U root -d dolphinscheduler -c '\dt' | wc -l   # 64 张表口�
 
 | 组件 | 优先排查 | 详细文档 |
 | --- | --- | --- |
-| Doris | priority_networks、conf 可写、FE health、BE 注册、口令 | [components/doris.md](components-doris) |
-| DS | 宿主 PG 连通、JVM 堆、sql.init.mode、固定 IP | [components/dolphinscheduler.md](components-dolphinscheduler) |
-| MinIO | 9000 与 9001、BE 侧可达、path-style、凭据 | [components/minio.md](components-minio) |
-| RustFS | 固定 IP、19000 与 19001、控制台登录、挂载目录属主 | [components/rustfs.md](components-rustfs) |
+| Doris | priority_networks、conf 可写、FE health、BE 注册、口令 | [Doris](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/5-01-olap/doris/安装教程-mac.md) |
+| DS | 宿主 PG 连通、JVM 堆、sql.init.mode、固定 IP | [DolphinScheduler](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/3-03-scheduling/dolphinscheduler/README.md) |
+| MinIO | 9000 与 9001、BE 侧可达、path-style、凭据 | [MinIO](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/1-02-object-storage/minio/README.md) |
+| RustFS | 固定 IP、19000 与 19001、控制台登录、挂载目录属主 | [RustFS](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/1-02-object-storage/rustfs/README.md) |
 | SeaweedFS | 端口映射、S3 身份、登录边界、数据目录 | 1-02-object-storage/seaweedfs/ |
 | Garage | region、bucket allow、无 versioning、无 Object Lock | 1-02-object-storage/garage/ |
-| Flink | 六个 jar、checkpoint、fenodes 端口、参数命名 | [components/flink.md](components-flink) |
-| Superset | SECRET_KEY、Talisman、PyMySQL / MySQLdb shim | [components/superset.md](components-superset) |
-| Kafka | listener / advertised、副本因子、CLI 路径 | [components/kafka.md](components-kafka) |
-| StarRocks | amd64 模拟、FE 堆、hostname、.2 端口避让、conf 可写 | [components/starrocks.md](components-starrocks) |
+| Flink | 六个 jar、checkpoint、fenodes 端口、参数命名 | [Flink](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/3-01-streaming/flink/README.md) |
+| Superset | SECRET_KEY、Talisman、PyMySQL / MySQLdb shim | [Superset](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/5-02-bi/superset/README.md) |
+| Kafka | listener / advertised、副本因子、CLI 路径 | [Kafka](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/2-01-messaging/kafka/README.md) |
+| StarRocks | amd64 模拟、FE 堆、hostname、.2 端口避让、conf 可写 | [StarRocks](https://github.com/wushuoyouting/ai-bigdata-chain-docker/blob/main/5-01-olap/starrocks/基本操作.md) |
 
 ---
 
